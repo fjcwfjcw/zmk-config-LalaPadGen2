@@ -72,6 +72,16 @@
             bindings = <&kp BACKSLASH>;
             key-positions = <20 21>;
         };
+
+        f10 {
+            bindings = <&kp F10>;
+            key-positions = <28 27>;
+        };
+
+        f6 {
+            bindings = <&kp F6>;
+            key-positions = <17 18>;
+        };
     };
 
     keymap {
