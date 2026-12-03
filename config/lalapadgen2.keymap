@@ -69,23 +69,18 @@
         };
 
         backslash {
-            bindings = <&kp BACKSLASH>;
+            bindings = <&kp QUESTION>;
             key-positions = <20 21>;
         };
 
-        f10 {
-            bindings = <&kp F10>;
-            key-positions = <28 27>;
-        };
-
-        f6 {
-            bindings = <&kp F6>;
-            key-positions = <17 18>;
-        };
-
         onbiki {
-            bindings = <&kt MINUS>;
-            key-positions = <26 25>;
+            bindings = <&kp MINUS>;
+            key-positions = <15 16>;
+        };
+
+        koron {
+            bindings = <&kp COLON>;
+            key-positions = <25 26>;
         };
     };
 
@@ -95,26 +90,26 @@
         DEFAULT_LAYER {
             display-name = "Default";
             bindings = <
-&kp Q           &kp W         &kp E         &kp R             &kp T                                &kp Y     &kp U     &kp I                                &kp O                         &kp P
-&kp A           &kp S         &kp D         &kp F             &kp G                                &kp H     &kp J     &kp K                                &kp L                         &kp ENTER
-&kp Z           &kp X         &kp C         &kp V             &kp B                                &kp N     &kp M     &kp COMMA                            &kp PERIOD                    &mt (LS(N9)) LS(NUMBER_8)
-&kp LEFT_SHIFT  &kp LEFT_WIN  &kp LEFT_ALT  &kp LEFT_CONTROL  &kp SPACE      &mkp LCLK  &mkp LCLK  &mo 2     &mo 1     &mt INTERNATIONAL_5 INTERNATIONAL_4  &mt (LS(NUMBER_6)) LS(MINUS)  &mt LS(NUMBER_2) MINUS
-                &to 2         &kp DELETE    &to 1             &kp BACKSPACE  &to 0      &kp UP     &kp LEFT  &kp DOWN  &kp RIGHT                            &none
-&mkp LCLK       &mkp RCLK     &mkp MCLK                                                                                &mkp LCLK                            &mkp RCLK                     &mkp MCLK
-&mkp MB4        &mkp MB5      &kp LG(TAB)   &kp LG(D)         &kp LCTRL                            &mkp MB4  &mkp MB5  &kp LG(TAB)                          &kp LG(D)                     &kp LCTRL
+&kp Q           &kp W         &kp E         &kp R             &kp T                                &kp Y     &kp U     &kp I                                &kp O                &kp P
+&kp A           &kp S         &kp D         &kp F             &kp G                                &kp H     &kp J     &kp K                                &kp L                &kp ENTER
+&kp Z           &kp X         &kp C         &kp V             &kp B                                &kp N     &kp M     &kp COMMA                            &kp PERIOD           &mt DOUBLE_QUOTES UNDER
+&kp LEFT_SHIFT  &kp LEFT_WIN  &kp LEFT_ALT  &kp LEFT_CONTROL  &kp SPACE      &mkp LCLK  &mkp LCLK  &mo 2     &mo 1     &mt INTERNATIONAL_4 INTERNATIONAL_5  &mt AMPERSAND EQUAL  &mt RIGHT_PARENTHESIS LEFT_PARENTHESIS
+                &to 2         &kp DELETE    &to 1             &kp BACKSPACE  &to 0      &kp UP     &kp LEFT  &kp DOWN  &kp RIGHT                            &kp F2
+&mkp LCLK       &mkp RCLK     &mkp MCLK                                                                                &mkp LCLK                            &mkp RCLK            &mkp MCLK
+&mkp MB4        &mkp MB5      &kp LG(TAB)   &kp LG(D)         &kp LCTRL                            &mkp MB4  &mkp MB5  &kp LG(TAB)                          &kp LG(D)            &kp LCTRL
             >;
         };
 
         SECONDARY_LAYER {
             display-name = "secondary_layer";
             bindings = <
-&trans        &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9  &kp N5                  &trans         &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9  &kp KP_PLUS
-&kp MINUS     &kp NUMBER_4   &kp NUMBER_5  &kp NUMBER_6  &kp N0                  &kp LS(SLASH)  &kp NUMBER_4   &kp NUMBER_5  &kp NUMBER_6  &kp KP_MINUS
-&kp NUMBER_0  &kp NUMBER_1   &kp NUMBER_2  &kp NUMBER_3  &kp F2                  &kp NUMBER_0   &kp NUMBER_1   &kp NUMBER_2  &kp NUMBER_3  &kp KP_ASTERISK
-&trans        &trans         &trans        &trans        &trans  &trans  &trans  &trans         &trans         &kp COMMA     &kp KP_DOT    &kp KP_DIVIDE
-              &trans         &trans        &trans        &trans  &trans  &trans  &trans         &trans         &trans        &trans
-&trans        &trans         &trans                                                                            &trans        &trans        &trans
-&kp LG(LEFT)  &kp LG(RIGHT)  &trans        &trans        &trans                  &kp LG(LEFT)   &kp LG(RIGHT)  &trans        &trans        &trans
+&trans        &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9  &kp N5                  &trans              &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9  &kp KP_PLUS
+&kp MINUS     &kp NUMBER_4   &kp NUMBER_5  &kp NUMBER_6  &kp N0                  &mt QUESTION SLASH  &kp NUMBER_4   &kp NUMBER_5  &kp NUMBER_6  &kp KP_MINUS
+&kp NUMBER_0  &kp NUMBER_1   &kp NUMBER_2  &kp NUMBER_3  &kp F2                  &kp NUMBER_0        &kp NUMBER_1   &kp NUMBER_2  &kp NUMBER_3  &kp KP_ASTERISK
+&trans        &trans         &trans        &trans        &trans  &trans  &trans  &trans              &trans         &kp COMMA     &kp KP_DOT    &kp KP_DIVIDE
+              &trans         &trans        &trans        &trans  &trans  &trans  &trans              &trans         &trans        &trans
+&trans        &trans         &trans                                                                                 &trans        &trans        &trans
+&kp LG(LEFT)  &kp LG(RIGHT)  &trans        &trans        &trans                  &kp LG(LEFT)        &kp LG(RIGHT)  &trans        &trans        &trans
             >;
         };
 
